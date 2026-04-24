@@ -3,6 +3,7 @@
   "description": "Firebase Functions para StockPro",
   "main": "lib/index.js",
   "scripts": {
+    "dev": "fnm use 22 &&firebase emulators:start --project demo-stockpro",
     "serve": "firebase emulators:start",
     "build": "tsc -p functions/tsconfig.json",
     "deploy": "firebase deploy --only functions"
